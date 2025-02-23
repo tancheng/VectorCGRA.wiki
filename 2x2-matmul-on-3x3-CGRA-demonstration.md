@@ -6,7 +6,7 @@ Code please refer to: [CgraSystolicArrayRTL.py](https://github.com/tancheng/Vect
 ![Screenshot from 2025-02-21 00-24-49](https://github.com/user-attachments/assets/d9a4e834-9e64-4003-8457-af68d2297703)
 
 2. Port direction and corresponding id in tile  
-Will add Tile introduction later.  
+(Will add Tile introduction later.)  
 
 ![Screenshot from 2025-02-21 00-25-44](https://github.com/user-attachments/assets/96dbc3cb-9d86-4ab4-aa81-4fe9a8df8518)
 
