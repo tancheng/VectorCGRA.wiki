@@ -2,4 +2,4 @@ This wiki will provide an introduction on how to perform 2x2 matrix multiplicati
 
 Code please refer to: [CgraRTL.py](https://github.com/tancheng/VectorCGRA/blob/master/cgra/CgraRTL.py) and [CgraRTL_test.py](https://github.com/tancheng/VectorCGRA/blob/master/cgra/test/CgraRTL_test.py).
 
-![weight_stationary_systolic_array](https://github.com/user-attachments/assets/3a8c0c78-7350-4b14-8024-996487a6f130)
+![weight_stationary_systolic_array](https://github.com/user-attachments/assets/384f86d5-bb3b-41db-891e-0a0e34f8c320)
