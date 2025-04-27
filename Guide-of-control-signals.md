@@ -1,4 +1,4 @@
-Sample code: https://github.com/tancheng/VectorCGRA/blob/da7c7164eb87f83f19d1d91edb23fd90c26893d3/cgra/test/CgraRTL_test.py#L339-L361
+**Sample code:** https://github.com/tancheng/VectorCGRA/blob/da7c7164eb87f83f19d1d91edb23fd90c26893d3/cgra/test/CgraRTL_test.py#L339-L361
 
 First, this comes from @tancheng 's structure of Tile, as below:
 ![Image](https://github.com/user-attachments/assets/7ed6af19-d13d-407d-84ca-84b438c89d4f)
