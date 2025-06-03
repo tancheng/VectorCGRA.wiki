@@ -39,7 +39,7 @@ endmodule
 
 ### Yosys Error Example
 
-When you synthesize the sv2v-generated Verilog with Yosys, you may encounter errors like:
+When you synthesize the sv2v-generated Verilog with [Yosys](https://github.com/YosysHQ/yosys) (same error in [synlig](https://github.com/chipsalliance/synlig)), you may encounter errors like:
 
 ```
 design.name_mangled.v:733: ERROR: Unsupported expression on dynamic range select on signal `\recv_data__rdy'!
