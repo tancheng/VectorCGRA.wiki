@@ -67,13 +67,13 @@ To avoid this flattening and keep array-like access in your design, you can **de
 s.prologue_count_inport = [InPort(PrologueCountType) for _ in range(num_inports)]
 
 # Declare a Wire array for internal use
-s.prologue_count_inport_temp = [Wire(PrologueCountType) for _ in range(num_inports)]
+s.prologue_count_wire = [Wire(PrologueCountType) for _ in range(num_inports)]
 
 # Connect each InPort to the corresponding Wire
 for i in range(num_inports):
-    s.prologue_count_inport[i] //= s.prologue_count_inport_temp[i]
+    s.prologue_count_inport[i] //= s.prologue_count_wire[i]
 
-# Use s.prologue_count_inport_temp as a normal array in your logic
+# Use s.prologue_count_wire as a normal array in your logic
 ```
 
 **SystemVerilog Example:**
@@ -82,16 +82,16 @@ for i in range(num_inports):
 module Example(
   input logic [2:0] prologue_count_inport [3]
 );
-  logic [2:0] prologue_count_inport_temp [3];
+  logic [2:0] prologue_count_wire [3];
 
   genvar i;
   generate
     for (i = 0; i < 3; i = i + 1) begin
-      assign prologue_count_inport_temp[i] = prologue_count_inport[i];
+      assign prologue_count_wire[i] = prologue_count_inport[i];
     end
   endgenerate
 
-  // Use prologue_count_inport_temp[i] in your logic
+  // Use prologue_count_wire[i] in your logic
 endmodule
 ```
 
